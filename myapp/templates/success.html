@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Deleted Succesfully</h1>
+</body>
+</html>
+<body>
+    
+
+     <form method="post">
+        {%csrf_token%}
+        <label>Book Name</label>
+        <input type="text" name="name" value="{{Books.bookName}}"> <br><br>
+        <label>Author Name</label>
+        <input type="text" name="author" value="{{Books.bookAuthor}}" ><br><br>
+        <label>Book Price</label>
+        <input type="text" name="price" value="{{Books.bookPrice}}"> <br><br>
+        <input type="submit">
+     </form>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+    
+
+
+</style>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    
+    <form method="post">
+        {%csrf_token%}
+        <label for="">User Name : </label>
+        <input type="text" name="USERNAME" placeholder="Enter Your User Name">
+        <label for="">Passward :</label>
+        <input type="text" name="PASSWORD" placeholder="Enter Your Passsward">
+        <input type="submit" name="Login" value="Login">
+    </form>
+
+    <button><a href="{% url 'register' %}">Register</a></button>
+
+   <button><a href="{% url 'index' %}">Index</a></button>
+
+</body>
+</html>
