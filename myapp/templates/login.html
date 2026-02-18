@@ -147,25 +147,26 @@ animation:spin 1s linear infinite;
 100%{transform:rotate(360deg);}
 }
 
-/* Links */
-.links{
+
+
+
+.siranuj{
 text-align:center;
-margin-top:20px;
+margin-top:15px;
+color:var(--text);
+font-size:14px;
 }
 
-.links a{
-text-decoration:none;
-margin:5px;
-padding:10px 18px;
-border-radius:8px;
-border:1px solid var(--primary);
+.siranuj a{
 color:var(--primary);
+text-decoration:none;
+font-weight:bold;
 }
 
-.links a:hover{
-background:var(--primary);
-color:white;
+.siranuj a:hover{
+text-decoration:underline;
 }
+
 
 </style>
 </head>
@@ -200,17 +201,14 @@ color:white;
 </form>
 
 <div class="links">
-<a href="{% url 'register' %}">Register</a>
-<a href="{% url 'index' %}">Index</a>
-</div>
-
-</div>
-
-<script>
+<p class="siranuj">
+Don't have an account?
+<a href="{% url 'register' %}">Register here</a>
+</p>
 
 
 
-</script>
+
 
 </body>
 </html>
